@@ -1,0 +1,1 @@
+import{n as e}from"./index-DMxM6u0P.js";var t=t=>e.put(`/company`,t);export{t as updateCompany};
